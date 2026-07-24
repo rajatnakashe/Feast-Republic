@@ -1,0 +1,181 @@
+/* ==========================================
+   FEAST REPUBLIC CO.
+   script.js
+========================================== */
+ 
+// Navbar Shadow on Scroll
+ 
+const navbar = document.querySelector("nav");
+ 
+window.addEventListener("scroll", () => {
+ 
+    if(window.scrollY > 80){
+ 
+        navbar.style.background = "rgba(0,0,0,.90)";
+        navbar.style.boxShadow = "0 10px 30px rgba(0,0,0,.45)";
+ 
+    }
+ 
+    else{
+ 
+        navbar.style.background = "rgba(0,0,0,.45)";
+        navbar.style.boxShadow = "none";
+ 
+    }
+ 
+});
+ 
+ 
+// Smooth Scroll
+ 
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+ 
+    anchor.addEventListener("click", function(e){
+ 
+        e.preventDefault();
+ 
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+ 
+            behavior:"smooth"
+ 
+        });
+ 
+    });
+ 
+});
+ 
+ 
+// Active Navigation
+ 
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll("nav ul li a");
+ 
+window.addEventListener("scroll", ()=>{
+ 
+    let current = "";
+ 
+    sections.forEach(section=>{
+ 
+        const sectionTop = section.offsetTop;
+ 
+        if(pageYOffset >= sectionTop-150){
+ 
+            current = section.getAttribute("id");
+ 
+        }
+ 
+    });
+ 
+    navLinks.forEach(link=>{
+ 
+        link.classList.remove("active");
+ 
+        if(link.getAttribute("href")=="#"+current){
+ 
+            link.classList.add("active");
+ 
+        }
+ 
+    });
+ 
+});
+ 
+ 
+// Reveal Animation
+ 
+const reveal = document.querySelectorAll(".card");
+ 
+function revealCards(){
+ 
+    reveal.forEach(card=>{
+ 
+        const windowHeight = window.innerHeight;
+ 
+        const revealTop = card.getBoundingClientRect().top;
+ 
+        const revealPoint = 120;
+ 
+        if(revealTop < windowHeight - revealPoint){
+ 
+            card.classList.add("show");
+ 
+        }
+ 
+    });
+ 
+}
+ 
+window.addEventListener("scroll", revealCards);
+ 
+ 
+// Back To Top Button
+ 
+const topButton = document.createElement("button");
+ 
+topButton.innerHTML = "↑";
+ 
+topButton.id = "topBtn";
+ 
+document.body.appendChild(topButton);
+ 
+topButton.style.position="fixed";
+topButton.style.bottom="30px";
+topButton.style.right="30px";
+topButton.style.width="50px";
+topButton.style.height="50px";
+topButton.style.borderRadius="50%";
+topButton.style.border="none";
+topButton.style.background="#c8a96a";
+topButton.style.color="#000";
+topButton.style.cursor="pointer";
+topButton.style.display="none";
+topButton.style.fontSize="22px";
+topButton.style.zIndex="999";
+ 
+window.addEventListener("scroll",()=>{
+ 
+    if(window.scrollY>400){
+ 
+        topButton.style.display="block";
+ 
+    }
+ 
+    else{
+ 
+        topButton.style.display="none";
+ 
+    }
+ 
+});
+ 
+topButton.onclick = ()=>{
+ 
+    window.scrollTo({
+ 
+        top:0,
+ 
+        behavior:"smooth"
+ 
+    });
+ 
+};
+ 
+ 
+// Footer Year
+ 
+const footer = document.querySelector("footer p:last-child");
+ 
+if(footer){
+ 
+    footer.innerHTML =
+ 
+    "© " + new Date().getFullYear() +
+ 
+    " Feast Republic Co. All Rights Reserved.";
+ 
+}
+ 
+ 
+console.log("Feast Republic Co. Website Loaded Successfully.");
+has context menu
+

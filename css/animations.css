@@ -1,0 +1,170 @@
+/* ==========================================
+   FEAST REPUBLIC CO.
+   animations.css
+========================================== */
+ 
+/* Fade Up */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+ 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+ 
+/* Fade Down */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+ 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+ 
+/* Fade Left */
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+ 
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+ 
+/* Fade Right */
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+ 
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+ 
+/* Zoom In */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+ 
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+ 
+/* Float */
+@keyframes float {
+ 
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+ 
+    50% {
+        transform: translateY(-12px);
+    }
+ 
+}
+ 
+/* Glow */
+@keyframes glow {
+ 
+    0% {
+        box-shadow: 0 0 5px rgba(200, 169, 106, .2);
+    }
+ 
+    50% {
+        box-shadow: 0 0 30px rgba(200, 169, 106, .6);
+    }
+ 
+    100% {
+        box-shadow: 0 0 5px rgba(200, 169, 106, .2);
+    }
+ 
+}
+ 
+/* Gradient Background */
+@keyframes gradientMove {
+ 
+    0% {
+        background-position: 0% 50%;
+    }
+ 
+    50% {
+        background-position: 100% 50%;
+    }
+ 
+    100% {
+        background-position: 0% 50%;
+    }
+ 
+}
+ 
+/* Hero Animation */
+.hero h1 {
+    animation: fadeDown 1s ease;
+}
+ 
+.hero p {
+    animation: fadeUp 1.3s ease;
+}
+ 
+.hero .btn {
+    animation: zoomIn 1.6s ease;
+}
+ 
+/* Card Animation */
+.card {
+    animation: fadeUp .8s ease;
+}
+ 
+/* Hover Effects */
+.card:hover {
+    transform: translateY(-10px);
+    transition: .4s;
+}
+ 
+.btn:hover {
+    transform: scale(1.05);
+    transition: .3s;
+}
+ 
+.logo img {
+    animation: float 4s ease-in-out infinite;
+}
+ 
+/* Gold Glow */
+.btn,
+.card:hover {
+    animation: glow 2s infinite;
+}
+ 
+/* Smooth Page Fade */
+body {
+    animation: fadeUp .8s ease;
+}
+ 
+/* Page Banner */
+.page-banner h1 {
+    animation: fadeDown 1s ease;
+}
+ 
+.page-banner p {
+    animation: fadeUp 1.2s ease;
+}

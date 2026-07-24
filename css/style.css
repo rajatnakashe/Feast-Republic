@@ -1,0 +1,587 @@
+/* ==========================================
+   FEAST REPUBLIC CO.
+   STYLE.CSS (PART 1)
+========================================== */
+ 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+ 
+body{
+ 
+    font-family:'Poppins',sans-serif;
+ 
+    background:#0d0d0d;
+ 
+    color:#ffffff;
+ 
+    overflow-x:hidden;
+ 
+}
+ 
+/* Scrollbar */
+ 
+::-webkit-scrollbar{
+ 
+    width:8px;
+ 
+}
+ 
+::-webkit-scrollbar-thumb{
+ 
+    background:#c8a96a;
+ 
+    border-radius:20px;
+ 
+}
+ 
+::-webkit-scrollbar-track{
+ 
+    background:#111;
+ 
+}
+ 
+/* Navbar */
+ 
+nav{
+ 
+    position:fixed;
+ 
+    top:0;
+ 
+    left:0;
+ 
+    width:100%;
+ 
+    padding:18px 8%;
+ 
+    display:flex;
+ 
+    justify-content:space-between;
+ 
+    align-items:center;
+ 
+    backdrop-filter:blur(15px);
+ 
+    background:rgba(0,0,0,.45);
+ 
+    z-index:999;
+ 
+}
+ 
+.logo h2{
+ 
+    color:#c8a96a;
+ 
+    letter-spacing:2px;
+ 
+    font-size:28px;
+ 
+}
+ 
+nav ul{
+ 
+    display:flex;
+ 
+    list-style:none;
+ 
+    gap:35px;
+ 
+}
+ 
+nav ul li a{
+ 
+    color:white;
+ 
+    text-decoration:none;
+ 
+    transition:.3s;
+ 
+    font-weight:500;
+ 
+}
+ 
+nav ul li a:hover{
+ 
+    color:#c8a96a;
+ 
+}
+ 
+/* Hero */
+ 
+.hero{
+ 
+    width:100%;
+ 
+    height:100vh;
+ 
+    background:url(images/hero.jpg);
+ 
+    background-size:cover;
+ 
+    background-position:center;
+ 
+    position:relative;
+ 
+}
+ 
+.overlay{
+ 
+    position:absolute;
+ 
+    width:100%;
+ 
+    height:100%;
+ 
+    background:rgba(0,0,0,.60);
+ 
+    display:flex;
+ 
+    flex-direction:column;
+ 
+    justify-content:center;
+ 
+    align-items:center;
+ 
+    text-align:center;
+ 
+    padding:20px;
+ 
+}
+ 
+.overlay h1{
+ 
+    font-size:70px;
+ 
+    max-width:900px;
+ 
+    line-height:1.2;
+ 
+}
+ 
+.overlay p{
+ 
+    margin-top:25px;
+ 
+    max-width:700px;
+ 
+    color:#dddddd;
+ 
+    font-size:20px;
+ 
+}
+ 
+.btn{
+ 
+    margin-top:40px;
+ 
+    display:inline-block;
+ 
+    padding:16px 45px;
+ 
+    background:#c8a96a;
+ 
+    color:black;
+ 
+    border-radius:40px;
+ 
+    text-decoration:none;
+ 
+    font-weight:600;
+ 
+    transition:.3s;
+ 
+}
+ 
+.btn:hover{
+ 
+    transform:translateY(-5px);
+ 
+    box-shadow:0px 15px 35px rgba(200,169,106,.35);
+ 
+}
+ 
+/* Section */
+ 
+section{
+ 
+    padding:120px 10%;
+ 
+}
+ 
+section h2{
+ 
+    text-align:center;
+ 
+    font-size:45px;
+ 
+    margin-bottom:20px;
+ 
+    color:#c8a96a;
+ 
+}
+ 
+section p{
+ 
+    color:#d5d5d5;
+ 
+    line-height:1.8;
+ 
+    text-align:center;
+ 
+    max-width:850px;
+ 
+    margin:auto;
+ 
+}
+ 
+/* Cards */
+ 
+.cards{
+ 
+    display:grid;
+ 
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ 
+    gap:30px;
+ 
+    margin-top:60px;
+ 
+}
+ 
+.card{
+ 
+    background:#171717;
+ 
+    padding:45px;
+ 
+    border-radius:20px;
+ 
+    text-align:center;
+ 
+    transition:.4s;
+ 
+    border:1px solid rgba(255,255,255,.05);
+ 
+}
+ 
+.card:hover{
+ 
+    transform:translateY(-12px);
+ 
+    border-color:#c8a96a;
+ 
+}
+ 
+.card i{
+ 
+    font-size:45px;
+ 
+    color:#c8a96a;
+ 
+    margin-bottom:25px;
+ 
+}
+ 
+.card h3{
+ 
+    margin-bottom:15px;
+ 
+}
+ 
+.card p{
+ 
+    font-size:15px;
+ 
+}
+
+/* ==========================================
+   STYLE.CSS (PART 2)
+   Vision • Contact • Footer • Responsive
+========================================== */
+ 
+/* ---------- Vision Section ---------- */
+ 
+.vision{
+ 
+    background:#111;
+    text-align:center;
+ 
+}
+ 
+.vision h2{
+ 
+    color:#c8a96a;
+    margin-bottom:25px;
+ 
+}
+ 
+.vision p{
+ 
+    max-width:850px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.9;
+ 
+}
+ 
+/* ---------- Contact ---------- */
+ 
+#contact{
+ 
+    background:#0f0f0f;
+    text-align:center;
+ 
+}
+ 
+#contact p{
+ 
+    margin-top:10px;
+    font-size:18px;
+ 
+}
+ 
+#contact button{
+ 
+    margin-top:40px;
+ 
+    padding:16px 45px;
+ 
+    border:none;
+ 
+    border-radius:50px;
+ 
+    background:#c8a96a;
+ 
+    color:#111;
+ 
+    font-size:16px;
+ 
+    font-weight:600;
+ 
+    cursor:pointer;
+ 
+    transition:.35s;
+ 
+}
+ 
+#contact button:hover{
+ 
+    transform:translateY(-5px);
+ 
+    box-shadow:0 15px 40px rgba(200,169,106,.35);
+ 
+}
+ 
+/* ---------- Footer ---------- */
+ 
+footer{
+ 
+    background:#070707;
+ 
+    padding:70px 10%;
+ 
+    text-align:center;
+ 
+}
+ 
+footer h3{
+ 
+    color:#c8a96a;
+ 
+    font-size:30px;
+ 
+    margin-bottom:15px;
+ 
+    letter-spacing:2px;
+ 
+}
+ 
+footer p{
+ 
+    color:#cfcfcf;
+ 
+    line-height:1.8;
+ 
+    margin:10px 0;
+ 
+}
+ 
+.social{
+ 
+    margin:30px 0;
+ 
+}
+ 
+.social i{
+ 
+    width:55px;
+ 
+    height:55px;
+ 
+    line-height:55px;
+ 
+    border-radius:50%;
+ 
+    background:#171717;
+ 
+    color:#c8a96a;
+ 
+    margin:0 10px;
+ 
+    font-size:22px;
+ 
+    transition:.35s;
+ 
+    cursor:pointer;
+ 
+}
+ 
+.social i:hover{
+ 
+    background:#c8a96a;
+ 
+    color:#111;
+ 
+    transform:translateY(-8px);
+ 
+}
+ 
+/* ---------- Reveal Animation ---------- */
+ 
+.card,
+section h2,
+section p{
+ 
+    animation:fadeUp .8s ease;
+ 
+}
+ 
+@keyframes fadeUp{
+ 
+    from{
+ 
+        opacity:0;
+ 
+        transform:translateY(40px);
+ 
+    }
+ 
+    to{
+ 
+        opacity:1;
+ 
+        transform:translateY(0);
+ 
+    }
+ 
+}
+ 
+/* ---------- Responsive ---------- */
+ 
+@media(max-width:992px){
+ 
+    .overlay h1{
+ 
+        font-size:52px;
+ 
+    }
+ 
+    nav{
+ 
+        padding:18px 6%;
+ 
+    }
+ 
+}
+ 
+@media(max-width:768px){
+ 
+    nav{
+ 
+        flex-direction:column;
+ 
+        gap:15px;
+ 
+    }
+ 
+    nav ul{
+ 
+        flex-wrap:wrap;
+ 
+        justify-content:center;
+ 
+        gap:18px;
+ 
+    }
+ 
+    .overlay h1{
+ 
+        font-size:40px;
+ 
+    }
+ 
+    .overlay p{
+ 
+        font-size:17px;
+ 
+    }
+ 
+    section{
+ 
+        padding:90px 7%;
+ 
+    }
+ 
+    section h2{
+ 
+        font-size:34px;
+ 
+    }
+ 
+}
+ 
+@media(max-width:480px){
+ 
+    .overlay h1{
+ 
+        font-size:30px;
+ 
+    }
+ 
+    .overlay p{
+ 
+        font-size:15px;
+ 
+    }
+ 
+    .logo h2{
+ 
+        font-size:22px;
+ 
+    }
+ 
+    .btn{
+ 
+        padding:14px 32px;
+ 
+        font-size:15px;
+ 
+    }
+ 
+    .card{
+ 
+        padding:30px;
+ 
+    }
+ 
+    footer h3{
+ 
+        font-size:24px;
+ 
+    }
+ 
+}
